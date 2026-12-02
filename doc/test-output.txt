@@ -1,0 +1,1384 @@
+* make shen-tests
+
+SHEN_ERL_ROOTDIR=/Users/ivan/iau/shen-erl bin/shen-erl --kl kl/core.kl kl/declarations.kl kl/dict.kl kl/extension-expand-dynamic.kl kl/extension-features.kl kl/extension-launcher.kl kl/init.kl kl/load.kl kl/macros.kl kl/prolog.kl kl/reader.kl kl/sequent.kl kl/sys.kl kl/t-star.kl kl/toplevel.kl kl/track.kl kl/types.kl kl/writer.kl kl/yacc.kl --output-dir ebin
+erl -pa /Users/ivan/iau/shen-erl/ebin -noshell -s shen_erl_init +P 524288 -extra --kl kl/core.kl kl/declarations.kl kl/dict.kl kl/extension-expand-dynamic.kl kl/extension-features.kl kl/extension-launcher.kl kl/init.kl kl/load.kl kl/macros.kl kl/prolog.kl kl/reader.kl kl/sequent.kl kl/sys.kl kl/t-star.kl kl/toplevel.kl kl/track.kl kl/types.kl kl/writer.kl kl/yacc.kl --output-dir ebin 
+shen-erl: compiling ["kl/core.kl","kl/declarations.kl","kl/dict.kl",
+                     "kl/extension-expand-dynamic.kl",
+                     "kl/extension-features.kl","kl/extension-launcher.kl",
+                     "kl/init.kl","kl/load.kl","kl/macros.kl","kl/prolog.kl",
+                     "kl/reader.kl","kl/sequent.kl","kl/sys.kl",
+                     "kl/t-star.kl","kl/toplevel.kl","kl/track.kl",
+                     "kl/types.kl","kl/writer.kl","kl/yacc.kl"] with opts [{output_dir,
+                                                                            "ebin"}]
+COMPILING kl_yacc
+COMPILING kl_writer
+:0: Warning: a term is constructed, but never used
+COMPILING kl_types
+COMPILING kl_track
+:0: Warning: a term is constructed, but never used
+COMPILING kl_toplevel
+COMPILING 'kl_t-star'
+:0: Warning: a term is constructed, but never used
+COMPILING kl_sys
+:0: Warning: a term is constructed, but never used
+COMPILING kl_sequent
+COMPILING kl_reader
+:0: Warning: a term is constructed, but never used
+COMPILING kl_prolog
+:0: Warning: a term is constructed, but never used
+COMPILING kl_macros
+COMPILING kl_load
+COMPILING kl_init
+:0: Warning: variable 'V4163' is unused
+COMPILING 'kl_extension-launcher'
+COMPILING 'kl_extension-features'
+:0: Warning: a term is constructed, but never used
+COMPILING 'kl_extension-expand-dynamic'
+COMPILING kl_dict
+:0: Warning: a term is constructed, but never used
+COMPILING kl_declarations
+:0: Warning: a term is constructed, but never used
+COMPILING kl_core
+Compiled successfully.
+SHEN_ERL_ROOTDIR=/Users/ivan/iau/shen-erl bin/shen-erl --script scripts/run-shen-tests.shen
+erl -pa /Users/ivan/iau/shen-erl/ebin -noshell -s shen_erl_init +P 524288 -extra --script scripts/run-shen-tests.shen 
+read-file-as-bytelist: "scripts/run-shen-tests.shen"
+read-file-as-bytelist: "README"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+read-file-as-bytelist: "runme.shen"
+read-file-as-bytelist: "harness.shen"
+ok
+ok
+ok
+:0: Warning: a term is constructed, but never used
+ok
+:0: Warning: a term is constructed, but never used
+ok
+:0: Warning: a term is constructed, but never used
+ok
+ok
+ok
+:0: Warning: a term is constructed, but never used
+ok
+
+run time: 0 secs
+loaded
+read-file-as-bytelist: "kerneltests.shen"
+10000000
+
+cartesian product: (load "cartprod.shen") = loaded
+read-file-as-bytelist: "cartprod.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+cartesian product: (cartesian-product (cons 1 (cons 2 (cons 3 ()))) (cons 1 (cons 2 (cons 3 ())))) = [[1 1] [1 2] [1 3] [2 1] [2 2] [2 3] [3 1] [3 2] [3 3]]
+
+run time: 0 secs
+passed
+passed ... 2
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+powerset: (load "powerset.shen") = loaded
+read-file-as-bytelist: "powerset.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+powerset: (powerset* (cons 1 (cons 2 (cons 3 ())))) = [[1 2 3] [1 2] [1 3] [1] [2 3] [2] [3] []]
+
+run time: 0 secs
+passed
+passed ... 4
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+bubble sort: (load "bubble version 1.shen") = loaded
+read-file-as-bytelist: "bubble version 1.shen"
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+bubble sort: (bubble-sort (cons 1 (cons 2 (cons 3 ())))) = [3 2 1]
+
+run time: 0 secs
+passed
+bubble sort: (load "bubble version 2.shen") = loaded
+read-file-as-bytelist: "bubble version 2.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+bubble sort: (bubble-sort (cons 1 (cons 2 (cons 3 ())))) = [3 2 1]
+
+run time: 0 secs
+passed
+passed ... 8
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+spreadsheet: (load "spreadsheet.shen") = loaded
+read-file-as-bytelist: "spreadsheet.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+spreadsheet: (assess-spreadsheet (cons (cons jim (cons (cons wages (cons (lambda Spreadsheet (get' frank wages Spreadsheet)) ())) (cons (cons tax (cons (lambda Spreadsheet (* (get' frank tax Spreadsheet) 0.8)) ())) ()))) (cons (cons frank (cons (cons wages (cons 20000 ())) (cons (cons tax (cons (lambda Spreadsheet (* 0.25 (get' frank wages Spreadsheet))) ())) ()))) ()))) = [[jim [wages 20000] [tax 4.0e3]] [frank [wages 20000] [tax 5.0e3]]]
+
+run time: 0 secs
+passed
+passed ... 10
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+primes: (load "prime.shen") = loaded
+read-file-as-bytelist: "prime.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+primes: (prime*? 1000003) = true
+
+run time: 0 secs
+passed
+primes: (load "mutual.shen") = loaded
+read-file-as-bytelist: "mutual.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+primes: (even*? 56) = true
+
+run time: 0 secs
+passed
+primes: (odd*? 77) = true
+
+run time: 0 secs
+passed
+primes: (load "change.shen") = loaded
+read-file-as-bytelist: "change.shen"
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+primes: (count-change 100) = 4563
+
+run time: 0 secs
+passed
+passed ... 17
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+semantic nets: (load "semantic net.shen") = loaded
+read-file-as-bytelist: "semantic net.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+:0: Warning: a term is constructed, but never used
+ok
+ok
+
+run time: 1 secs
+
+run time: 1 secs
+passed
+semantic nets: (clear Mark_Tarver) = []
+
+run time: 0 secs
+passed
+semantic nets: (clear man) = []
+
+run time: 0 secs
+passed
+semantic nets: (assert (cons Mark_Tarver (cons is_a (cons man ())))) = [man]
+
+run time: 0 secs
+passed
+semantic nets: (assert (cons man (cons type_of (cons human ())))) = [human]
+
+run time: 0 secs
+passed
+semantic nets: (query (cons is (cons Mark_Tarver (cons human ())))) = yes
+
+run time: 0 secs
+passed
+passed ... 23
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+einsteins riddle: (load "einsteins-riddle.shen") = loaded
+read-file-as-bytelist: "einsteins-riddle.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+einsteins riddle: ((lambda V26 (lambda L27 (lambda K28 (lambda C29 (do (shen.incinfs) (riddle V26 L27 K28 C29)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = german
+
+run time: 0 secs
+passed
+passed ... 25
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+Prolog call: (load "call.shen") = loaded
+read-file-as-bytelist: "call.shen"
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+Prolog call: ((lambda V30 (lambda L31 (lambda K32 (lambda C33 (let X (shen.newpv V30) (shen.gc V30 (do (shen.incinfs) (mapit (fn consit) (cons 1 (cons 2 (cons 3 ()))) X V30 L31 K32 (freeze (return X V30 L31 K32 C33)))))))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = [[1 1] [1 2] [1 3]]
+
+run time: 0 secs
+passed
+Prolog call: ((lambda V34 (lambda L35 (lambda K36 (lambda C37 (do (shen.incinfs) (different 1 2 V34 L35 K36 C37)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = true
+
+run time: 0 secs
+passed
+Prolog call: ((lambda V38 (lambda L39 (lambda K40 (lambda C41 (do (shen.incinfs) (different 1 1 V38 L39 K40 C41)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = false
+
+run time: 0 secs
+passed
+passed ... 29
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+Prolog cut: (load "cut.shen") = loaded
+read-file-as-bytelist: "cut.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+Prolog cut: ((lambda V42 (lambda L43 (lambda K44 (lambda C45 (let X (shen.newpv V42) (shen.gc V42 (do (shen.incinfs) (a X V42 L43 K44 (freeze (return X V42 L43 K44 C45)))))))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = 4
+
+run time: 0 secs
+passed
+passed ... 31
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+Prolog naive reverse: (load "nreverseprolog.shen") = loaded
+read-file-as-bytelist: "nreverseprolog.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+Prolog naive reverse: ((lambda V46 (lambda L47 (lambda K48 (lambda C49 (let X (shen.newpv V46) (shen.gc V46 (do (shen.incinfs) (nreverse (cons 1 (cons 2 (cons 3 (cons 4 ())))) X V46 L47 K48 (freeze (return X V46 L47 K48 C49)))))))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = [4 3 2 1]
+
+run time: 0 secs
+passed
+passed ... 33
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+findall in Prolog: (load "findall.shen") = loaded
+read-file-as-bytelist: "findall.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+findall in Prolog: ((lambda V50 (lambda L51 (lambda K52 (lambda C53 (do (shen.incinfs) (fads mark V50 L51 K52 C53)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = [tea chocolate]
+
+run time: 0 secs
+passed
+passed ... 35
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+Prolog tableau: (load "tableauprolog.shen") = loaded
+read-file-as-bytelist: "tableauprolog.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+Prolog tableau: ((lambda V54 (lambda L55 (lambda K56 (lambda C57 (do (shen.incinfs) (prop () (cons (cons p (cons <=> (cons q ()))) (cons <=> (cons (cons q (cons <=> (cons p ()))) ()))) V54 L55 K56 C57)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = true
+
+run time: 0 secs
+passed
+Prolog tableau: ((lambda V58 (lambda L59 (lambda K60 (lambda C61 (do (shen.incinfs) (prop () (cons (cons p (cons <=> (cons q ()))) (cons <=> (cons (cons q (cons <=> (cons r ()))) ()))) V58 L59 K60 C61)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = false
+
+run time: 0 secs
+passed
+passed ... 38
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+proplog: (load "proplog version 1.shen") = loaded
+read-file-as-bytelist: "proplog version 1.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+proplog: (backchain q (cons (cons q (cons <= (cons p ()))) (cons (cons q (cons <= (cons r ()))) (cons (cons r (cons <= ())) ())))) = proved
+
+run time: 0 secs
+passed
+proplog: (backchain q (cons (cons q (cons <= (cons p ()))) (cons (cons q (cons <= (cons r ()))) ()))) = ...
+
+run time: 0 secs
+passed
+proplog: (load "proplog version 2.shen") = loaded
+read-file-as-bytelist: "proplog version 2.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+proplog: (backchain q (cons (cons q (cons <= (cons p ()))) (cons (cons q (cons <= (cons r ()))) (cons r ())))) = true
+
+run time: 0 secs
+passed
+proplog: (backchain q (cons (cons q (cons <= (cons p ()))) (cons (cons q (cons <= (cons r ()))) ()))) = false
+
+run time: 0 secs
+passed
+passed ... 44
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+metaprogramming: (load "metaprog.shen") = loaded
+read-file-as-bytelist: "metaprog.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+metaprogramming: (do (generate_parser (cons sent (cons --> (cons np (cons vp (cons np (cons --> (cons name (cons np (cons --> (cons det (cons n (cons name (cons --> (cons "John" (cons name (cons --> (cons "Bill" (cons name (cons --> (cons "Tom" (cons det (cons --> (cons "the" (cons det (cons --> (cons "a" (cons det (cons --> (cons "that" (cons det (cons --> (cons "this" (cons n (cons --> (cons "girl" (cons n (cons --> (cons "ball" (cons vp (cons --> (cons vtrans (cons np (cons vp (cons --> (cons vintrans (cons vtrans (cons --> (cons "kicks" (cons vtrans (cons --> (cons "likes" (cons vintrans (cons --> (cons "jumps" (cons vintrans (cons --> (cons "flies" ())))))))))))))))))))))))))))))))))))))))))))))))))))))))))) ok) = ok
+
+run time: 0 secs
+passed
+passed ... 46
+failed ... 0
+pass rate ... 100.0%
+
+ok
+
+binary number datatype: (load "binary.shen") = loaded
+read-file-as-bytelist: "binary.shen"
+changing the arity of complement may cause errors
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+binary number datatype: (complement (cons 1 (cons 0 ()))) = [0 1]
+
+run time: 0 secs
+FUN: #Fun<_kl_cufjnzdmouiytvdxzsvapvywxlzheqmb.1.83228106> returned
+failed; continue? (y/n) y
+
+binary number datatype: (load "streams.shen") = loaded
+read-file-as-bytelist: "streams.shen"
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+binary number datatype: (fst (delay (@p 0 (@p (+ 1) (lambda X false))))) = 1
+
+run time: 0 secs
+passed
+passed ... 49
+failed ... 1
+pass rate ... 98.0%
+
+ok
+
+calculator: (load "calculator.shen") = loaded
+read-file-as-bytelist: "calculator.shen"
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+calculator: (do-calculation (cons (cons num (cons 12 ())) (cons + (cons (cons (cons num (cons 7 ())) (cons * (cons (cons num (cons 4 ())) ()))) ())))) = 40
+
+run time: 0 secs
+passed
+passed ... 51
+failed ... 1
+pass rate ... 98.07692307692307%
+
+ok
+
+structures 1: (load "structures-untyped.shen") = loaded
+read-file-as-bytelist: "structures-untyped.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+structures 1: (defstruct ship (cons length (cons name ()))) = ship
+
+run time: 0 secs
+passed
+structures 1: (make-ship 200 "Mary Rose") = [[structure | ship] [length | 200] [name | "Mary Rose"]]
+
+run time: 0 secs
+passed
+structures 1: (ship-length (make-ship 200 "Mary Rose")) = 200
+
+run time: 0 secs
+passed
+structures 1: (ship-name (make-ship 200 "Mary Rose")) = "Mary Rose"
+
+run time: 0 secs
+passed
+passed ... 56
+failed ... 1
+pass rate ... 98.24561403508771%
+
+ok
+
+structures 2: (load "structures-typed.shen") = loaded
+read-file-as-bytelist: "structures-typed.shen"
+ok
+ok
+ok
+ok
+ok
+defstruct
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+structures 2: (defstruct ship (cons (@p length number) (cons (@p name string) ()))) = ship
+
+run time: 0 secs
+passed
+structures 2: (make-ship 200 "Mary Rose") = [[structure | ship] [length | 200] [name | "Mary Rose"]]
+
+run time: 0 secs
+passed
+structures 2: (ship-length (make-ship 200 "Mary Rose")) = 200
+
+run time: 0 secs
+passed
+structures 2: (ship-name (make-ship 200 "Mary Rose")) = "Mary Rose"
+
+run time: 0 secs
+passed
+passed ... 61
+failed ... 1
+pass rate ... 98.38709677419355%
+
+ok
+
+classes 1: (load "classes-untyped.shen") = loaded
+read-file-as-bytelist: "classes-untyped.shen"
+ok
+:0: Warning: a term is constructed, but never used
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+classes 1: (defclass ship (cons length (cons name ()))) = ship
+
+run time: 0 secs
+passed
+classes 1: (set s (make-instance ship)) = [[class | ship] [length | fail] [name | fail]]
+
+run time: 0 secs
+passed
+classes 1: (has-value? length (value s)) = false
+
+run time: 0 secs
+passed
+classes 1: (set s (change-value (value s) length 100)) = [[class | ship] [length | 100] [name | fail]]
+
+run time: 0 secs
+passed
+classes 1: (get-value length (value s)) = 100
+
+run time: 0 secs
+passed
+passed ... 67
+failed ... 1
+pass rate ... 98.52941176470588%
+
+ok
+
+classes 2: (load "classes-typed.shen") = loaded
+read-file-as-bytelist: "classes-typed.shen"
+defclass
+ok
+ok
+ok
+make-instance
+:0: Warning: a term is constructed, but never used
+ok
+get-value
+ok
+ok
+has-value?
+ok
+ok
+has-attribute?
+ok
+change-value
+ok
+instance-of
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+classes 2: (defclass ship (cons (@p length number) (cons (@p name string) ()))) = ship
+
+run time: 0 secs
+passed
+classes 2: (has-value? length (make-instance ship)) = false
+
+run time: 0 secs
+passed
+classes 2: (change-value (make-instance ship) length 100) = [[class | ship] [length | 100] [name | fail]]
+
+run time: 0 secs
+passed
+classes 2: (get-value length (change-value (make-instance ship) length 100)) = 100
+
+run time: 0 secs
+passed
+passed ... 72
+failed ... 1
+pass rate ... 98.63013698630137%
+
+ok
+
+abstract datatypes: (load "stack.shen") = loaded
+read-file-as-bytelist: "stack.shen"
+empty-stack
+push
+top
+pop
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+abstract datatypes: (top (push 0 (empty-stack _))) = 0
+
+run time: 0 secs
+passed
+passed ... 74
+failed ... 1
+pass rate ... 98.66666666666667%
+
+ok
+:0: Warning: a term is constructed, but never used
+
+yacc: (load "yacc.shen") = loaded
+read-file-as-bytelist: "yacc.shen"
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+yacc: (compile (fn <sent>) (cons the (cons cat (cons likes (cons the (cons dog ())))))) = [the cat likes the dog]
+
+run time: 0 secs
+passed
+yacc: (trap-error (compile (fn <sent>) (cons the (cons cat (cons likes (cons the (cons canary ())))))) (lambda E (fail))) = ...
+
+run time: 0 secs
+passed
+yacc: (compile (fn <asbscs>) (cons a (cons a (cons a (cons b (cons b (cons c ()))))))) = [a a a b b c]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <find-digit>) (cons a (cons v (cons f (cons g (cons 6 (cons y (cons u ())))))))) = [6]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <vp>) (cons chases (cons the (cons cat ())))) = [chases the cat]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <des>) (cons (cons d ()) (cons (cons e (cons e ())) ()))) = [d e e]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <sent'>) (cons the (cons cat (cons likes (cons the (cons dog ())))))) = [is it true that your father likes the dog ?]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <as>) (cons a (cons a (cons a ())))) = [a a a]
+
+run time: 0 secs
+passed
+yacc: (compile (fn <find-digit'>) (cons a (cons v (cons f (cons g (cons 6 (cons y (cons u ())))))))) = [6 y u]
+
+run time: 0 secs
+passed
+yacc: (trap-error (compile (fn <asbs'cs>) (cons a (cons v (cons f (cons g (cons 6 (cons y (cons u ())))))))) (lambda E (fail))) = ...
+
+run time: 0 secs
+passed
+yacc: (compile (fn <find-digit''>) (cons a (cons v (cons f (cons g (cons 6 (cons y (cons u ())))))))) = 6
+
+run time: 0 secs
+passed
+yacc: (compile (fn <anbncn>) (cons a (cons a (cons a (cons b (cons b (cons b (cons c (cons c (cons c ())))))))))) = [a a a b b b c c c]
+
+run time: 0 secs
+passed
+passed ... 87
+failed ... 1
+pass rate ... 98.86363636363636%
+
+ok
+[]
+true
+
+N Queens: (preclude-all-but ()) = []
+
+run time: 0 secs
+passed
+N Queens: (tc +) = true
+
+run time: 0 secs
+passed
+N Queens: (load "n queens.shen") = loaded
+read-file-as-bytelist: "n queens.shen"
+ok : (number --> (list (list number)))
+ok : (number --> (list number))
+ok : (number --> ((list number) --> (list (list number))))
+ok : (number --> ((list number) --> boolean))
+ok : (number --> ((list number) --> (list number)))
+ok : ((list number) --> boolean)
+ok : ((list number) --> boolean)
+ok : (number --> (number --> ((list number) --> boolean)))
+
+run time: 0 secs
+
+typechecked in 36804 inferences
+
+run time: 0 secs
+passed
+N Queens: (n-queens 5) = [[4 2 5 3 1] [3 5 2 4 1] [5 3 1 4 2] [4 1 3 5 2] [5 2 4 1 3] [1 4 2 5 3] [2 5 3 1 4] [1 3 5 2 4] [3 1 4 2 5] [2 4 1 3 5]]
+
+run time: 0 secs
+passed
+N Queens: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 92
+failed ... 1
+pass rate ... 98.9247311827957%
+
+ok
+
+search: (tc +) = true
+
+run time: 0 secs
+passed
+search: (load "search.shen") = loaded
+read-file-as-bytelist: "search.shen"
+ok : (state --> ((state --> (list state)) --> ((state --> boolean) --> boolean)))
+ok : ((state --> (list state)) --> ((state --> boolean) --> ((list state) --> boolean)))
+ok : ((A --> boolean) --> ((list A) --> boolean))
+ok : (state --> ((state --> (list state)) --> ((state --> boolean) --> boolean)))
+ok : ((state --> (list state)) --> ((state --> boolean) --> ((list state) --> boolean)))
+ok : ((state --> number) --> (state --> ((state --> (list state)) --> ((state --> boolean) --> boolean))))
+ok : ((state --> number) --> ((state --> (list state)) --> ((state --> boolean) --> ((list state) --> boolean))))
+ok : ((state --> number) --> ((list state) --> (list state)))
+ok : ((A --> (A --> boolean)) --> ((list A) --> (list A)))
+ok : ((A --> (A --> boolean)) --> ((list A) --> (list A)))
+
+run time: 0 secs
+
+typechecked in 40069 inferences
+
+run time: 0 secs
+passed
+search: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 95
+failed ... 1
+pass rate ... 98.95833333333334%
+
+ok
+
+montague: (tc +) = true
+
+run time: 0 secs
+passed
+montague: (load "montague.shen") = loaded
+read-file-as-bytelist: "montague.shen"
+ok : symbol
+ok : symbol
+ok : ((list t) ==> f)
+ok : ((list t) ==> ((t --> f) --> f))
+ok : (t --> boolean)
+ok : ((list t) ==> (t --> f))
+ok : (t --> boolean)
+ok : ((list t) ==> (t --> f))
+ok : ((list t) ==> (t --> f))
+ok : ((list t) ==> (t --> f))
+ok : (t --> boolean)
+ok : ((list t) ==> (t --> (t --> f)))
+ok : (t --> boolean)
+ok : ((list t) ==> ((t --> f) --> ((t --> f) --> f)))
+
+run time: 0 secs
+
+typechecked in 52045 inferences
+
+run time: 0 secs
+passed
+montague: (compile (fn <sent>) (cons Mary (cons likes (cons John ())))) = [likes Mary John]
+
+run time: 0 secs
+passed
+passed ... 98
+failed ... 1
+pass rate ... 98.98989898989899%
+
+ok
+
+c-: (tc +) = true
+
+run time: 0 secs
+passed
+c-: (load "c-minus.shen") = loaded
+read-file-as-bytelist: "c-minus.shen"
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : (string --> (list string))
+ok : ((list string) ==> program)
+ok : ((list string) ==> (list statement))
+ok : ((list string) ==> main)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> (list statement))
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> (list expr))
+ok : ((list string) ==> expr)
+ok : ((list string) ==> expr)
+ok : ((list string) ==> expr)
+ok : ((list string) ==> expr)
+ok : ((list string) ==> expr)
+ok : ((list string) ==> expr)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> infix)
+ok : ((list string) ==> constant)
+ok : ((list string) ==> number)
+ok : ((list string) ==> (list integer))
+ok : ((list string) ==> (list integer))
+ok : ((list integer) --> ((list integer) --> number))
+ok : ((list integer) --> integer)
+ok : ((list integer) --> number)
+ok : ((list integer) --> (integer --> number))
+ok : (integer --> (integer --> integer))
+ok : ((list string) ==> string)
+ok : ((list string) ==> integer)
+ok : ((list string) ==> (list integer))
+ok : ((list string) ==> string)
+ok : (string --> integer)
+ok : ((list A) --> integer)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> string)
+ok : ((list string) ==> string)
+ok : ((list string) ==> string)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> statement)
+ok : ((list string) ==> integer)
+ok : ((list string) ==> type)
+ok : ((list string) ==> (list symbol))
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> string)
+ok : ((list string) ==> string)
+ok : ((list string) ==> string)
+ok : (string --> boolean)
+ok : ((list string) ==> string)
+ok : ((list string) ==> procedure)
+ok : ((list string) ==> parameters)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+ok : ((list string) ==> symbol)
+
+run time: 1 secs
+
+typechecked in 167095 inferences
+
+run time: 1 secs
+passed
+passed ... 100
+failed ... 1
+pass rate ... 99.00990099009901%
+
+ok
+
+L interpreter: (tc +) = true
+
+run time: 0 secs
+passed
+L interpreter: (load "interpreter.shen") = loaded
+read-file-as-bytelist: "interpreter.shen"
+ok : symbol
+ok : symbol
+ok : symbol
+ok : symbol
+ok : (l-formula --> l-formula)
+ok : (l-formula --> l-formula)
+ok : (l-formula --> boolean)
+ok : (A --> l-formula)
+ok : (A --> l-formula)
+ok : ((list (pattern * l-formula)) --> (l-formula --> l-formula))
+ok : (pattern --> (l-formula --> (list (pattern * l-formula))))
+ok : ((list (pattern * l-formula)) --> boolean)
+ok : (pattern --> (l-formula --> (l-formula --> l-formula)))
+ok : (pattern --> (pattern --> boolean))
+
+run time: 2 secs
+
+typechecked in 986962 inferences
+
+run time: 2 secs
+passed
+L interpreter: (normal-form (cons (cons (cons y-combinator (cons (cons /. (cons ADD (cons (cons /. (cons X (cons (cons /. (cons Y (cons (cons if (cons (cons = (cons X (cons 0 ()))) (cons Y (cons (cons (cons ADD (cons (cons -- (cons X ())) ())) (cons (cons ++ (cons Y ())) ())) ())))) ()))) ()))) ()))) ())) (cons 3 ())) (cons 4 ()))) = 7
+
+run time: 0 secs
+passed
+L interpreter: (normal-form (cons (cons (cons y-combinator (cons (cons /. (cons APPEND (cons (cons /. (cons X (cons (cons /. (cons Y (cons (cons if (cons (cons = (cons X (cons () ()))) (cons Y (cons (cons cons (cons (cons (cons /. (cons (cons cons (cons A (cons B ()))) (cons A ()))) (cons X ())) (cons (cons (cons APPEND (cons (cons (cons /. (cons (cons cons (cons A (cons B ()))) (cons B ()))) (cons X ())) ())) (cons Y ())) ()))) ())))) ()))) ()))) ()))) ())) (cons (cons cons (cons 1 (cons () ()))) ())) (cons (cons cons (cons 2 (cons () ()))) ()))) = [cons 1 [cons 2 []]]
+
+run time: 0 secs
+passed
+L interpreter: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 105
+failed ... 1
+pass rate ... 99.05660377358491%
+
+ok
+
+proof assistant: (tc +) = true
+
+run time: 0 secs
+passed
+proof assistant: (load "proof assistant.shen") = loaded
+read-file-as-bytelist: "proof assistant.shen"
+ok : symbol
+ok : symbol
+ok : (A --> symbol)
+ok : (number --> (list wff))
+ok : (A --> wff)
+ok : ((list ((list wff) * wff)) --> ((list ((list ((list wff) * wff)) * ((list ((list wff) * wff)) --> (list ((list wff) * wff))))) --> (list ((list ((list wff) * wff)) * ((list ((list wff) * wff)) --> (list ((list wff) * wff)))))))
+ok : (string --> symbol)
+ok : ((list ((list ((list wff) * wff)) * ((list ((list wff) * wff)) --> (list ((list wff) * wff))))) --> (number --> symbol))
+ok : ((list ((list wff) * wff)) --> (number --> symbol))
+ok : ((list A) --> (number --> symbol))
+ok : (A --> ((list ((list wff) * wff)) --> (list ((list wff) * wff))))
+ok : ((list ((list wff) * wff)) --> (list ((list wff) * wff)))
+ok : ((list ((list ((list wff) * wff)) * ((list ((list wff) * wff)) --> (list ((list wff) * wff))))) --> (list ((list wff) * wff)))
+
+run time: 0 secs
+
+typechecked in 990755 inferences
+
+run time: 0 secs
+passed
+proof assistant: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 108
+failed ... 1
+pass rate ... 99.08256880733946%
+
+ok
+
+quantifier machine: (tc +) = true
+
+run time: 0 secs
+passed
+quantifier machine: (load "qmachine.shen") = loaded
+read-file-as-bytelist: "qmachine.shen"
+ok : symbol
+ok : ((progression A) --> A)
+ok : ((progression A) --> (progression A))
+ok : ((progression A) --> boolean)
+ok : (A --> ((progression A) --> (progression A)))
+ok : ((progression A) --> ((A --> boolean) --> boolean))
+ok : ((progression A) --> ((A --> boolean) --> boolean))
+ok : ((progression A) --> ((A --> B) --> ((B --> (C --> C)) --> (C --> C))))
+ok : ((progression A) --> ((A --> boolean) --> boolean))
+ok : ((progression A) --> ((A --> boolean) --> boolean))
+ok : ((progression A) --> ((A --> B) --> number))
+ok : (A --> (B --> B))
+ok : ((progression A) --> ((A --> boolean) --> (list A)))
+ok : (number --> number)
+ok : (number --> boolean)
+ok : (number --> (number --> (number --> boolean)))
+
+run time: 0 secs
+
+typechecked in 1002114 inferences
+
+run time: 0 secs
+passed
+quantifier machine: (exists (cons 1 (cons (+ 1) (cons (= 100) ()))) (> 50)) = true
+
+run time: 0 secs
+passed
+quantifier machine: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 112
+failed ... 1
+pass rate ... 99.11504424778761%
+
+ok
+
+depth first search: (tc +) = true
+
+run time: 0 secs
+passed
+depth first search: (load "depth.shen") = loaded
+read-file-as-bytelist: "depth.shen"
+changing the arity of depth may cause errors
+ok : (A --> ((A --> (list A)) --> ((A --> boolean) --> ((A --> boolean) --> (list A)))))
+ok : ((list A) --> ((A --> (list A)) --> ((A --> boolean) --> ((A --> boolean) --> ((list A) --> (list A))))))
+
+run time: 1 secs
+
+typechecked in 1003567 inferences
+
+run time: 1 secs
+passed
+depth first search: (depth 4 (lambda X (cons (+ X 3) (cons (+ X 4) (cons (+ X 5) ())))) (lambda X (= X 27)) (lambda X (> X 27))) = [4 7 10 13 16 19 22 27]
+
+failed with error error:undef
+failed; continue? (y/n) y
+
+depth first search: (depth 4 (lambda X (cons (+ X 3) ())) (lambda X (= X 27)) (lambda X (> X 27))) = []
+
+failed with error error:undef
+failed; continue? (y/n) y
+
+depth first search: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 115
+failed ... 3
+pass rate ... 97.45762711864407%
+
+ok
+
+secd: (tc +) = true
+
+run time: 0 secs
+passed
+secd: (load "secd1.shen") = loaded
+read-file-as-bytelist: "secd1.shen"
+ok : symbol
+ok : symbol
+ok : (ob --> ob)
+ok : ((list ob) --> ((list (symbol * ob)) --> ((list ob) --> ((list ((list ob) * ((list (symbol * ob)) * (list ob)))) --> ob))))
+ok : (ob --> ((list (symbol * ob)) --> boolean))
+ok : (ob --> ((list (symbol * ob)) --> ob))
+
+run time: 0 secs
+
+typechecked in 1011568 inferences
+
+run time: 0 secs
+passed
+secd: (evaluate (cons (cons lambda (cons x (cons x ()))) (cons b ()))) = b
+
+run time: 0 secs
+passed
+secd: (evaluate (cons lambda (cons x (cons x ())))) = [closure [] x x]
+
+run time: 0 secs
+passed
+secd: (let If (cons lambda (cons z (cons (cons lambda (cons x (cons (cons lambda (cons y (cons (cons (cons z (cons x ())) (cons y ())) ()))) ()))) ()))) (let True (cons lambda (cons x (cons (cons lambda (cons y (cons x ()))) ()))) (evaluate (cons (cons (cons If (cons True ())) (cons a ())) (cons b ()))))) = a
+
+run time: 0 secs
+passed
+passed ... 120
+failed ... 3
+pass rate ... 97.5609756097561%
+
+ok
+
+unification: (tc -) = false
+
+run time: 0 secs
+passed
+unification: (load "unification.shen") = loaded
+read-file-as-bytelist: "unification.shen"
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+unification: (unify (cons f (cons a ())) X) = [[X f a]]
+
+run time: 0 secs
+passed
+unification: (unify (cons f (cons Y ())) (cons f (cons b ()))) = [[Y | b]]
+
+run time: 0 secs
+passed
+passed ... 124
+failed ... 3
+pass rate ... 97.63779527559055%
+
+ok
+
+total in Prolog: (load "totalprolog.shen") = loaded
+read-file-as-bytelist: "totalprolog.shen"
+ok
+ok
+7625
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+total in Prolog: ((lambda V62 (lambda L63 (lambda K64 (lambda C65 (let Person (shen.newpv V62) (shen.gc V62 (let Age (shen.newpv V62) (shen.gc V62 (let Ages (shen.newpv V62) (shen.gc V62 (let Total (shen.newpv V62) (shen.gc V62 (do (shen.incinfs) (findall Age (lived (shen.deref Person V62) (shen.deref Age V62)) Ages V62 L63 K64 (freeze (total Ages Total V62 L63 K64 (freeze (return Total V62 L63 K64 C65)))))))))))))))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = 7625
+
+run time: 0 secs
+passed
+passed ... 126
+failed ... 3
+pass rate ... 97.67441860465115%
+
+ok
+
+Prolog fork: (load "fork.shen") = loaded
+read-file-as-bytelist: "fork.shen"
+ok
+ok
+ok
+ok
+ok
+
+run time: 0 secs
+
+run time: 0 secs
+passed
+Prolog fork: ((lambda V66 (lambda L67 (lambda K68 (lambda C69 (do (shen.incinfs) (g1 a V66 L67 K68 C69)))))) (shen.prolog-vector) (@v true (@v 0 (vector 0))) 0 (freeze true)) = true
+
+run time: 0 secs
+passed
+passed ... 128
+failed ... 3
+pass rate ... 97.70992366412213%
+
+ok
+
+Prolog interpreter: (tc +) = true
+
+run time: 0 secs
+passed
+Prolog interpreter: (load "prologinterp.shen") = loaded
+read-file-as-bytelist: "prologinterp.shen"
+ok : symbol
+ok : symbol
+ok : symbol
+ok : (atom --> (atom --> (list (term * term))))
+ok : ((list term) --> ((list term) --> ((list (term * term)) --> (list (term * term)))))
+ok : (term --> (term --> ((list (term * term)) --> (list (term * term)))))
+ok : (term --> (term --> boolean))
+ok : (term --> ((list (term * term)) --> term))
+ok : (term --> ((list (term * term)) --> term))
+ok : (term --> (term --> boolean))
+ok : ((A --> boolean) --> ((list A) --> boolean))
+ok : ((list atom) --> ((list horn-clause) --> boolean))
+ok : ((list atom) --> (list atom))
+ok : ((list term) --> (list atom))
+ok : ((list term) --> (list term))
+:0: Warning: a term is constructed, but never used
+ok : ((list atom) --> ((list horn-clause) --> ((list horn-clause) --> boolean)))
+ok : (horn-clause --> atom)
+ok : (horn-clause --> (list atom))
+ok : (atom --> ((list (term * term)) --> atom))
+ok : ((list term) --> boolean)
+ok : (horn-clause --> horn-clause)
+ok : (horn-clause --> (list term))
+ok : (atom --> (list term))
+ok : (term --> (list term))
+ok : ((list term) --> (horn-clause --> horn-clause))
+ok : (term --> (term --> (horn-clause --> horn-clause)))
+ok : (term --> (term --> (atom --> atom)))
+ok : (term --> (term --> (term --> term)))
+
+run time: 0 secs
+
+typechecked in 1044795 inferences
+
+run time: 0 secs
+passed
+Prolog interpreter: (tc -) = false
+
+run time: 0 secs
+passed
+passed ... 131
+failed ... 3
+pass rate ... 97.76119402985076%
+
+ok
+0
+
+run time: 10 secs
+loaded
+
+run time: 10 secs
+loaded
+
+run time: 10 secs
+loaded
+
+run time: 10 secs
+File `scripts/run-shen-tests.shen` loaded successfully.
